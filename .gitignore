@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+!.env.example
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dados brutos do mapa (grandes demais para o Git; o site usa src/data/geo/mundo.json)
+*.zip
+geoBoundaries*

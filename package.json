@@ -1,0 +1,32 @@
+{
+  "name": "uminternauta",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Acervo aberto de jingles e material de campanhas eleitorais, por país e por ano.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "verificar-acervo": "node scripts/verificar-acervo.mjs"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.1",
+    "lottie-web": "^5.12.2",
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.0",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.6.0"
+  }
+}

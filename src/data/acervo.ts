@@ -1,0 +1,223 @@
+import type { Candidato, Item, NotaItem, Pais, TipoEleicao } from "./tipos";
+
+/**
+ * O ACERVO
+ * ========
+ * Este é o único arquivo que precisa ser editado para publicar material novo.
+ * Passo a passo em docs/COMO-ADICIONAR.md.
+ *
+ * Os arquivos de áudio ficam em public/audio/<pais>/<eleicao>/<arquivo>.mp3
+ * com nomes em minúsculas, sem acentos e sem espaços.
+ */
+
+function jingle(
+  pais: string,
+  eleicao: string,
+  arquivo: string,
+  titulo: string,
+  extra: { nota?: NotaItem; autoria?: string } = {},
+): Item {
+  return {
+    id: `${pais}-${eleicao}-${arquivo}`,
+    tipo: "jingle",
+    titulo,
+    arquivo: `/audio/${pais}/${eleicao}/${arquivo}.mp3`,
+    ...extra,
+  };
+}
+
+function candidato(slug: string, nome: string, partido: string, itens: Item[]): Candidato {
+  return { slug, nome, partido, itens };
+}
+
+function previstas(tipo: TipoEleicao, anos: (number | [number, string, string])[]) {
+  return anos.map((a) =>
+    typeof a === "number"
+      ? { slug: String(a), ano: a, rotulo: String(a), tipo }
+      : { slug: a[1], ano: a[0], rotulo: a[2], tipo },
+  );
+}
+
+export const acervo: Pais[] = [
+  {
+    slug: "argentina",
+    iso: "ARG",
+    nome: { pt: "Argentina", en: "Argentina", es: "Argentina" },
+    eleicoes: [
+      {
+        slug: "1983",
+        ano: 1983,
+        rotulo: "1983",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("raul-alfonsin", "Raúl Alfonsín", "UCR", [
+            jingle("argentina", "1983", "alfonsin-venceremos", "Venceremos"),
+            jingle("argentina", "1983", "alfonsin-la-radicala", "La radicala"),
+            jingle("argentina", "1983", "alfonsin-marcha-radical", "Marcha radical"),
+          ]),
+          candidato("italo-luder", "Ítalo Luder", "PJ", [
+            jingle("argentina", "1983", "luder-que-hermosa-cancion", "Qué hermosa canción", {
+              autoria: "Víctor Heredia",
+            }),
+          ]),
+        ],
+      },
+      {
+        slug: "1989",
+        ano: 1989,
+        rotulo: "1989",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("carlos-menem", "Carlos Menem", "PJ", [
+            jingle("argentina", "1989", "menem-valerosos-corazones", "Valerosos corazones, compañeros", {
+              autoria: "Claudia Brant",
+            }),
+          ]),
+          candidato("eduardo-angeloz", "Eduardo Angeloz", "UCR", [
+            jingle("argentina", "1989", "angeloz-se-puede", "Se puede"),
+            jingle("argentina", "1989", "angeloz-se-puede-rara", "Se puede", { nota: "versao-rara" }),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("presidencial", [1995, 1999, 2003, 2007, 2011, 2015, 2019, 2023]),
+  },
+  {
+    slug: "chile",
+    iso: "CHL",
+    nome: { pt: "Chile", en: "Chile", es: "Chile" },
+    eleicoes: [
+      {
+        slug: "1989",
+        ano: 1989,
+        rotulo: "1989",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("patricio-aylwin", "Patricio Aylwin", "PDC", [
+            jingle("chile", "1989", "aylwin-gana-la-gente", "Gana la gente"),
+            jingle("chile", "1989", "aylwin-vamos-a-ganar", "Vamos a ganar"),
+            jingle("chile", "1989", "aylwin-somos-mas", "Somos más"),
+            jingle("chile", "1989", "aylwin-brilla-el-sol", "Brilla el sol con la nueva primavera"),
+            jingle("chile", "1989", "aylwin-brilla-el-sol-2", "Brilla el sol con la nueva primavera", {
+              nota: "versao-2",
+            }),
+            jingle("chile", "1989", "aylwin-con-la-nueva-primavera", "Con la nueva primavera", {
+              nota: "versao-completa",
+            }),
+          ]),
+          candidato("hernan-buchi", "Hernán Büchi", "UDI", [
+            jingle("chile", "1989", "buchi-es-diferente", "Büchi es diferente"),
+          ]),
+        ],
+      },
+      {
+        slug: "1993",
+        ano: 1993,
+        rotulo: "1993",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("eduardo-frei", "Eduardo Frei Ruiz-Tagle", "PDC", [
+            jingle("chile", "1993", "frei-para-los-nuevos-tiempos", "Para los nuevos tiempos"),
+          ]),
+          candidato("arturo-alessandri", "Arturo Alessandri Besa", "Independente", [
+            jingle("chile", "1993", "alessandri-chile-quiere-mas", "Chile quiere más"),
+          ]),
+        ],
+      },
+      {
+        slug: "1999-2000",
+        ano: 1999,
+        rotulo: "1999–2000",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("ricardo-lagos", "Ricardo Lagos", "PPD", [
+            jingle("chile", "1999-2000", "lagos-chile-mucho-mejor", "Chile mucho mejor"),
+            jingle("chile", "1999-2000", "lagos-con-chile", "Lagos con Chile"),
+          ]),
+          candidato("joaquin-lavin", "Joaquín Lavín", "UDI", [
+            jingle("chile", "1999-2000", "lavin-viva-el-cambio", "Viva el cambio"),
+            jingle("chile", "1999-2000", "lavin-viva-el-cambio-ao-vivo", "Viva el cambio", { nota: "ao-vivo" }),
+            jingle("chile", "1999-2000", "lavin-soplan-vientos-de-cambio", "Soplan vientos de cambio"),
+            jingle("chile", "1999-2000", "lavin-unete-al-cambio", "Únete al cambio"),
+          ]),
+        ],
+      },
+    ],
+    previstas: [
+      ...previstas("plebiscito", [[1988, "plebiscito-1988", "1988"]]),
+      ...previstas("presidencial", [
+        [2005, "2005-2006", "2005–2006"],
+        [2009, "2009-2010", "2009–2010"],
+        2013,
+        2017,
+        2021,
+        2025,
+      ]),
+    ],
+  },
+  {
+    slug: "peru",
+    iso: "PER",
+    nome: { pt: "Peru", en: "Peru", es: "Perú" },
+    eleicoes: [
+      {
+        slug: "1980",
+        ano: 1980,
+        rotulo: "1980",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("fernando-belaunde", "Fernando Belaúnde Terry", "Acción Popular", [
+            jingle("peru", "1980", "belaunde-con-belaunde-para-ganar", "Con Belaúnde para ganar"),
+            jingle("peru", "1980", "belaunde-con-fernando-belaunde-y-ap", "Con Fernando Belaúnde y AP"),
+            jingle("peru", "1980", "belaunde-para-todos", "Belaúnde para todos"),
+            jingle("peru", "1980", "belaunde-todos-con-belaunde", "Todos con Belaúnde"),
+          ]),
+          candidato("armando-villanueva", "Armando Villanueva", "APRA", [
+            jingle("peru", "1980", "villanueva-el-apra-es-el-camino", "El APRA es el camino"),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("presidencial", [1985, 1990, 1995, 2000, 2001, 2006, 2011, 2016, 2021, 2026]),
+  },
+  {
+    slug: "italia",
+    iso: "ITA",
+    nome: { pt: "Itália", en: "Italy", es: "Italia" },
+    eleicoes: [
+      {
+        slug: "1994",
+        ano: 1994,
+        rotulo: "1994",
+        tipo: "legislativa",
+        candidatos: [
+          candidato("silvio-berlusconi", "Silvio Berlusconi", "Forza Italia", [
+            jingle("italia", "1994", "berlusconi-forza-italia", "Forza Italia"),
+          ]),
+        ],
+      },
+      {
+        slug: "1996",
+        ano: 1996,
+        rotulo: "1996",
+        tipo: "legislativa",
+        candidatos: [
+          candidato("silvio-berlusconi", "Silvio Berlusconi", "Forza Italia", [
+            jingle("italia", "1996", "berlusconi-azzurra-liberta", "Azzurra libertà"),
+            jingle("italia", "1996", "berlusconi-azzurra-liberta-curta", "Azzurra libertà", {
+              nota: "versao-curta",
+            }),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("legislativa", [2001, 2006, 2008, 2013, 2018, 2022]),
+  },
+  {
+    slug: "brasil",
+    iso: "BRA",
+    nome: { pt: "Brasil", en: "Brazil", es: "Brasil" },
+    eleicoes: [],
+    previstas: previstas("presidencial", [1989]),
+  },
+];
