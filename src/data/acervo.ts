@@ -177,8 +177,19 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+        {
+    slug: "1985",
+    ano: 1985,
+    rotulo: "1985",
+    tipo: "presidencial",
+    candidatos: [
+      candidato("alan-garcia", "Alan García", "APRA", [
+        jingle("peru", "1985", "garcia-grupo-alegria", "Grupo Alegria"),
+      ]),
     ],
-    previstas: previstas("presidencial", [1985, 1990, 1995, 2000, 2001, 2006, 2011, 2016, 2021, 2026]),
+  },
+    ],
+    previstas: previstas("presidencial", [1990, 1995, 2000, 2001, 2006, 2011, 2016, 2021, 2026]),
   },
   {
     slug: "italia",
