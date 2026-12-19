@@ -177,7 +177,7 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
-        {
+          {
     slug: "1985",
     ano: 1985,
     rotulo: "1985",
@@ -185,6 +185,13 @@ export const acervo: Pais[] = [
     candidatos: [
       candidato("alan-garcia", "Alan García", "APRA", [
         jingle("peru", "1985", "garcia-grupo-alegria", "Grupo Alegria"),
+       
+      candidato("alfonso-barrantes", "Alfonso Barrantes", "IU", [
+        jingle("peru", "1985", "barrantes-el-pueblo-ya-marcha", "El pueblo ya marcha"),
+      ]),
+      candidato("luis-bedoya", "Luis Bedoya Reyes", "PPC", [
+        jingle("peru", "1985", "bedoya-es-presidente", "Bedoya es Presidente"),
+        jingle("peru", "1985", "bedoya-llego-la-hora", "Llegó la hora"),
       ]),
     ],
   },
