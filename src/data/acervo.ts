@@ -206,12 +206,12 @@ export const acervo: Pais[] = [
         tipo: "presidencial",
         candidatos: [
           candidato("alberto-fujimori", "Alberto Fujimori", "Cambio 90", [
-            jingle("peru", "1990", "fujimori-honradez-hq", "Honradez, Tecnología y Trabajo (HQ)"),
             jingle("peru", "1990", "fujimori-honradez-v1", "Honradez, Tecnología y Trabajo (V1)"),
-            jingle("peru", "1990", "fujimori-un-presidente-como-tu", "Un presidente como tú"),
+            jingle("peru", "1990", "fujimori-honradez-hq", "Honradez, Tecnología y Trabajo (HQ)"),
+            jingle("peru", "1990", "un-presidente-como-tu", "Un presidente como tú"),
           ]),
           candidato("mario-vargas-llosa", "Mario Vargas Llosa", "FREDEMO", [
-            jingle("peru", "1990", "vargas-llosa-vamos-peru", "Vamos Perú"),
+            jingle("peru", "1990", "vamos-peru", "Vamos Perú"),
             jingle("peru", "1990", "vargas-llosa-vota-por-vargas-llosa", "Vota por Vargas Llosa"),
           ]),
           candidato("luis-alva-castro", "Luis Alva Castro", "APRA", [
