@@ -199,8 +199,28 @@ export const acervo: Pais[] = [
       ]),
     ],
   },
+      {
+        slug: "1990",
+        ano: 1990,
+        rotulo: "1990",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("alberto-fujimori", "Alberto Fujimori", "Cambio 90", [
+            jingle("peru", "1990", "fujimori-honradez-hq", "Honradez, Tecnología y Trabajo (HQ)"),
+            jingle("peru", "1990", "fujimori-honradez-v1", "Honradez, Tecnología y Trabajo (V1)"),
+            jingle("peru", "1990", "fujimori-un-presidente-como-tu", "Un presidente como tú"),
+          ]),
+          candidato("mario-vargas-llosa", "Mario Vargas Llosa", "FREDEMO", [
+            jingle("peru", "1990", "vargas-llosa-vamos-peru", "Vamos Perú"),
+            jingle("peru", "1990", "vargas-llosa-vota-por-vargas-llosa", "Vota por Vargas Llosa"),
+          ]),
+          candidato("luis-alva-castro", "Luis Alva Castro", "APRA", [
+            jingle("peru", "1990", "lucho-con-el-pueblo", "Lucho con el pueblo"),
+        ],
+      },
+
     ],
-    previstas: previstas("presidencial", [1990, 1995, 2000, 2001, 2006, 2011, 2016, 2021, 2026]),
+    previstas: previstas("presidencial", [1995, 2000, 2001, 2006, 2011, 2016, 2021, 2026]),
   },
   {
     slug: "italia",
