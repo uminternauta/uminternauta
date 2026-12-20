@@ -185,6 +185,10 @@ export const acervo: Pais[] = [
     candidatos: [
       candidato("alan-garcia", "Alan García", "APRA", [
         jingle("peru", "1985", "garcia-grupo-alegria", "Grupo Alegria"),
+        jingle("peru", "1985", "garcia-otra-version", "Otra versión"),
+        jingle("peru", "1985", "garcia-llegara", "Alan García llegará"),
+        jingle("peru", "1985", "garcia-con-alan", "Con Alan"),
+        jingle("peru", "1985", "un-futuro-diferente", "Un futuro diferente"),
              ]),
       candidato("alfonso-barrantes", "Alfonso Barrantes", "IU", [
         jingle("peru", "1985", "barrantes-el-pueblo-ya-marcha", "El pueblo ya marcha"),
