@@ -219,8 +219,20 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+            {
+        slug: "1995",
+        ano: 1995,
+        rotulo: "1995",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("alberto-fujimori", "Alberto Fujimori", "Cambio 90 - Nueva Mayoría", [
+            jingle("peru", "1995", "peru-no-puede-parar", "Perú no puede parar"),
+            jingle("peru", "1995", "peru-pais-con-futuro", "Perú, país con futuro"),
+          ]),
+        ],
+      },
     ],
-    previstas: previstas("presidencial", [1995, 2000, 2001, 2006, 2011, 2016, 2021, 2026]),
+    previstas: previstas("presidencial", [2000, 2001, 2006, 2011, 2016, 2021, 2026]),
   },
   {
     slug: "italia",
