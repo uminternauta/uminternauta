@@ -199,7 +199,7 @@ export const acervo: Pais[] = [
       ]),
     ],
   },
-      {
+        {
         slug: "1990",
         ano: 1990,
         rotulo: "1990",
@@ -216,9 +216,9 @@ export const acervo: Pais[] = [
           ]),
           candidato("luis-alva-castro", "Luis Alva Castro", "APRA", [
             jingle("peru", "1990", "lucho-con-el-pueblo", "Lucho con el pueblo"),
+          ]),
         ],
       },
-
     ],
     previstas: previstas("presidencial", [1995, 2000, 2001, 2006, 2011, 2016, 2021, 2026]),
   },
