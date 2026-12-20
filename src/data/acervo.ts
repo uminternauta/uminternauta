@@ -245,8 +245,30 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+                  {
+        slug: "2001",
+        ano: 2001,
+        rotulo: "2001",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("alan-garcia", "Alan García", "APRA", [
+            jingle("peru", "2001", "alan-peru-2001", "Alan Perú 2001"),
+            jingle("peru", "2001", "y-se-llama-peru", "Y se llama Perú"),
+          ]),
+          candidato("alejandro-toledo", "Alejandro Toledo", "Perú Posible", [
+            jingle("peru", "2001", "jovenes-por-el-cambio", "Jóvenes por el Cambio (Completo)"),
+            jingle("peru", "2001", "un-peru-capaz-con-toledo-mas", "Un Perú capaz, con Toledo Más (Completo)"),
+            jingle("peru", "2001", "hagamos-la-casa", "Un Perú capaz, con Toledo Más (V1)"),
+            jingle("peru", "2001", "jovenes-x-cambio-v2", "Jóvenes por el Cambio (spot)"),
+          ]),
+          candidato("lourdes-flores", "Lourdes Flores Nano", "Unidad Nacional", [
+            jingle("peru", "2001", "vamos-lourdes", "Vamos Lourdes"),
+            jingle("peru", "2001", "el-peru-que-queremos", "El Perú que queremos"),
+          ]),
+        ],
+      },
     ],
-    previstas: previstas("presidencial", [2000, 2001, 2006, 2011, 2016, 2021, 2026]),
+    previstas: previstas("presidencial", [2006, 2011, 2016, 2021, 2026]),
   },
   {
     slug: "italia",
