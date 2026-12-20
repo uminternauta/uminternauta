@@ -231,6 +231,20 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+            {
+        slug: "2000",
+        ano: 2000,
+        rotulo: "2000",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("alberto-fujimori", "Alberto Fujimori", "Perú 2000", [
+            jingle("peru", "2000", "el-ritmo-del-chino", "El ritmo del Chino"),
+          ]),
+          candidato("alejandro-toledo", "Alejandro Toledo", "Perú Posible", [
+            jingle("peru", "2000", "asi-es-mi-peru-toledo", "Así es mi Perú"),
+          ]),
+        ],
+      },
     ],
     previstas: previstas("presidencial", [2000, 2001, 2006, 2011, 2016, 2021, 2026]),
   },
