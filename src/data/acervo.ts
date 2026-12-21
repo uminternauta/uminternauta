@@ -142,11 +142,38 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+                  {
+        slug: "2005-2006",
+        ano: 2005,
+        rotulo: "2005–2006",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("michelle-bachelet", "Michelle Bachelet", "Concertación", [
+            jingle("chile", "2005-2006", "estoy-contigo-bachelet", "Estoy contigo"),
+            jingle("chile", "2005-2006", "se-vive-se-siente-bachelet", "Se vive, se siente"),
+            jingle("chile", "2005-2006", "mas-bachelet-para-chile", "Más Bachelet para Chile"),
+            jingle("chile", "2005-2006", "mas-bachelet-para-chile-version-intermedia", "Más Bachelet para Chile (intermedia)"),
+            jingle("chile", "2005-2006", "mas-bachelet-para-chile-versioncorta", "Más Bachelet para Chile (corta)"),
+            jingle("chile", "2005-2006", "karaoke-mas-bachelet-para-chile", "Más Bachelet para Chile (BG)"),
+            jingle("chile", "2005-2006", "karaokeintermedio-mas-bachelet-para-chile", "Más Bachelet para Chile (BG intermedio)"),
+            jingle("chile", "2005-2006", "karaokecorto-mas-bachelet-para-chile", "Más Bachelet para Chile (BG corto)"),
+          ]),
+          candidato("sebastian-pinera", "Sebastián Piñera", "Renovación Nacional", [
+            jingle("chile", "2005-2006", "se-puede-sonar-pinera", "Se puede soñar, se puede avanzar"),
+            jingle("chile", "2005-2006", "pinera-sepuede-corto", "Se puede (spot)"),
+            jingle("chile", "2005-2006", "franja-pinera-sepuede", "Se puede (franja)"),
+          ]),
+          candidato("joaquin-lavin", "Joaquín Lavín", "UDI", [
+            jingle("chile", "2005-2006", "alas-para-todos-pop", "Alas para todos (pop)"),
+            jingle("chile", "2005-2006", "alas-para-todos-lavin-completo", "Alas para todos (completo)"),
+            jingle("chile", "2005-2006", "alas-para-todos-franja", "Alas para todos (franja)"),
+          ]),
+        ],
+      },
     ],
     previstas: [
       ...previstas("plebiscito", [[1988, "plebiscito-1988", "1988"]]),
       ...previstas("presidencial", [
-        [2005, "2005-2006", "2005–2006"],
         [2009, "2009-2010", "2009–2010"],
         2013,
         2017,
