@@ -388,8 +388,22 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+            {
+        slug: "2006",
+        ano: 2006,
+        rotulo: "2006",
+        tipo: "legislativa",
+        candidatos: [
+          candidato("mszp", "Partido Socialista Húngaro", "MSZP", [
+            jingle("hungria", "2006", "ferenc-guyrcsany-campaign-song-2006", "Campaign song (Gyurcsány)"),
+          ]),
+          candidato("fidesz", "Aliança dos Jovens Democratas", "Fidesz", [
+            jingle("hungria", "2006", "kitoro-oromre-lelj-vegre-magyarorszag-orban06", "Kitörő örömre lelj végre, Magyarország"),
+          ]),
+        ],
+      },
     ],
-    previstas: previstas("legislativa", [1998, 2002, 2006, 2010, 2014, 2018, 2022, 2026]),
+    previstas: previstas("legislativa", [1998, 2002, 2010, 2014, 2018, 2022, 2026]),
   },
   {
     slug: "brasil",
