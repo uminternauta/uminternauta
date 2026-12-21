@@ -374,8 +374,22 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+            {
+        slug: "1994",
+        ano: 1994,
+        rotulo: "1994",
+        tipo: "legislativa",
+        candidatos: [
+          candidato("mszp", "Partido Socialista Húngaro", "MSZP", [
+            jingle("hungria", "1994", "mszp-szignal-1994", "Szignál"),
+          ]),
+          candidato("fidesz", "Aliança dos Jovens Democratas", "Fidesz", [
+            jingle("hungria", "1994", "igazi-dal-fidesz-1994", "Igazi dal"),
+          ]),
+        ],
+      },
     ],
-    previstas: previstas("legislativa", [1994, 1998, 2002, 2006, 2010, 2014, 2018, 2022, 2026]),
+    previstas: previstas("legislativa", [1998, 2002, 2006, 2010, 2014, 2018, 2022, 2026]),
   },
   {
     slug: "brasil",
