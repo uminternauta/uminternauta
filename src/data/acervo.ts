@@ -413,8 +413,19 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+            {
+        slug: "2018",
+        ano: 2018,
+        rotulo: "2018",
+        tipo: "parlamentar",
+        candidatos: [
+          candidato("gergely-karacsony", "Gergely Karácsony", "MSZP-Párbeszéd", [
+            jingle("hungria", "2018", "karacsony-gergely-2018", "Karácsony Gergely"),
+          ]),
+        ],
+      },
     ],
-    previstas: previstas("parlamentar", [1998, 2002, 2010, 2018, 2022, 2026]),
+    previstas: previstas("parlamentar", [1998, 2002, 2010, 2022, 2026]),
   },
   {
     slug: "brasil",
