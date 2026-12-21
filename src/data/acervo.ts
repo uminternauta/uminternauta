@@ -323,7 +323,7 @@ export const acervo: Pais[] = [
     previstas: previstas("presidencial", [2011, 2016, 2021, 2026]),
   },
   {
-    slug: "italia",
+        slug: "italia",
     iso: "ITA",
     nome: { pt: "Itália", en: "Italy", es: "Italia" },
     eleicoes: [
@@ -354,6 +354,28 @@ export const acervo: Pais[] = [
       },
     ],
     previstas: previstas("legislativa", [2001, 2006, 2008, 2013, 2018, 2022]),
+  },
+  {
+    slug: "hungria",
+    iso: "HUN",
+    nome: { pt: "Hungria", en: "Hungary", es: "Hungría" },
+    eleicoes: [
+      {
+        slug: "1990",
+        ano: 1990,
+        rotulo: "1990",
+        tipo: "legislativa",
+        candidatos: [
+          candidato("mdf", "Fórum Democrático Húngaro", "MDF", [
+            jingle("hungria", "1990", "mdf", "MDF"),
+          ]),
+          candidato("szdsz", "Aliança dos Democratas Livres", "SZDSZ", [
+            jingle("hungria", "1990", "szdsz-zene-szabad-hangokra-attende", "Zene szabad hangokra"),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("legislativa", [1994, 1998, 2002, 2006, 2010, 2014, 2018, 2022, 2026]),
   },
   {
     slug: "brasil",
