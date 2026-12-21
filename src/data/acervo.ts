@@ -267,8 +267,33 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+            {
+        slug: "2006",
+        ano: 2006,
+        rotulo: "2006",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("ollanta-humala", "Ollanta Humala", "Unión por el Perú", [
+            jingle("peru", "2006", "es-mi-patria-ollanta", "Es mi pátria"),
+            jingle("peru", "2006", "futuro-para-todos-ollanta", "Futuro para todos"),
+            jingle("peru", "2006", "somos-mas-ollanta", "¡Somos más!"),
+          ]),
+          candidato("alan-garcia", "Alan García", "APRA", [
+            jingle("peru", "2006", "regueton-de-la-estrella", "El Reguetón de la Estrella"),
+            jingle("peru", "2006", "valicha-estrellas", "Valicha Estrellas (franja)"),
+            jingle("peru", "2006", "valicha-estrellas-hq", "Valicha Estrellas (HQ)"),
+          ]),
+          candidato("lourdes-flores", "Lourdes Flores Nano", "Unidad Nacional", [
+            jingle("peru", "2006", "lourdes-franja", "Nos vamos pa' arriba (franja)"),
+            jingle("peru", "2006", "nos-vamos-pa-arriba-lourdes", "Nos vamos pa' arriba (completo)"),
+          ]),
+          candidato("martha-chavez", "Martha Chávez", "Alianza por el Futuro", [
+            jingle("peru", "2006", "el-chino-va-a-volver-martha", "¡El chino va a volver!"),
+          ]),
+        ],
+      },
     ],
-    previstas: previstas("presidencial", [2006, 2011, 2016, 2021, 2026]),
+    previstas: previstas("presidencial", [2011, 2016, 2021, 2026]),
   },
   {
     slug: "italia",
