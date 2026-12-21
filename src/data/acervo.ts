@@ -402,8 +402,19 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+            {
+        slug: "2014",
+        ano: 2014,
+        rotulo: "2014",
+        tipo: "parlamentar",
+        candidatos: [
+          candidato("fidesz", "Aliança dos Jovens Democratas", "Fidesz", [
+            jingle("hungria", "2014", "mi-vagyunk-a-fidesz-2014", "Mi vagyunk a Fidesz"),
+          ]),
+        ],
+      },
     ],
-    previstas: previstas("parlamentar", [1998, 2002, 2010, 2014, 2018, 2022, 2026]),
+    previstas: previstas("parlamentar", [1998, 2002, 2010, 2018, 2022, 2026]),
   },
   {
     slug: "brasil",
