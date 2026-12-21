@@ -75,9 +75,10 @@ const pt = {
     vazio: "O material deste país está em preparação.",
     abrir: "Abrir",
   },
-  eleicao: {
+    eleicao: {
     tituloPresidencial: "Eleição presidencial de",
     tituloLegislativa: "Eleições legislativas de",
+    tituloParlamentar: "Eleições parlamentares de",
     tituloPlebiscito: "Plebiscito de",
     ouvirTudo: "Ouvir todos",
     candidatosTitulo: "Candidatos",
@@ -248,9 +249,10 @@ const en: Dicionario = {
     vazio: "Material for this country is in preparation.",
     abrir: "Open",
   },
-  eleicao: {
+    eleicao: {
     tituloPresidencial: "Presidential election of",
     tituloLegislativa: "General election of",
+    tituloParlamentar: "Parliamentary election of",
     tituloPlebiscito: "Plebiscite of",
     ouvirTudo: "Play all",
     candidatosTitulo: "Candidates",
@@ -414,9 +416,10 @@ const es: Dicionario = {
     vazio: "El material de este país está en preparación.",
     abrir: "Abrir",
   },
-  eleicao: {
+    eleicao: {
     tituloPresidencial: "Elección presidencial de",
     tituloLegislativa: "Elecciones generales de",
+    tituloParlamentar: "Elecciones parlamentarias de",
     tituloPlebiscito: "Plebiscito de",
     ouvirTudo: "Escuchar todo",
     candidatosTitulo: "Candidatos",
