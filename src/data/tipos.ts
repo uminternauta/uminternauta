@@ -34,7 +34,7 @@ export interface Candidato {
   itens: Item[];
 }
 
-export type TipoEleicao = "presidencial" | "legislativa" | "plebiscito";
+export type TipoEleicao = "presidencial" | "legislativa" | "plebiscito" | "parlamentar";
 
 export interface Eleicao {
   /** Parte da URL: 1989, 1999-2000, plebiscito-1988 */

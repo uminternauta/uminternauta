@@ -364,7 +364,7 @@ export const acervo: Pais[] = [
         slug: "1990",
         ano: 1990,
         rotulo: "1990",
-        tipo: "legislativa",
+        tipo: "parlamentar",
         candidatos: [
           candidato("mdf", "Fórum Democrático Húngaro", "MDF", [
             jingle("hungria", "1990", "mdf", "MDF"),
@@ -378,7 +378,7 @@ export const acervo: Pais[] = [
         slug: "1994",
         ano: 1994,
         rotulo: "1994",
-        tipo: "legislativa",
+        tipo: "parlamentar",
         candidatos: [
           candidato("mszp", "Partido Socialista Húngaro", "MSZP", [
             jingle("hungria", "1994", "mszp-szignal-1994", "Szignál"),
@@ -392,10 +392,10 @@ export const acervo: Pais[] = [
         slug: "2006",
         ano: 2006,
         rotulo: "2006",
-        tipo: "legislativa",
+        tipo: "parlamentar",
         candidatos: [
           candidato("mszp", "Partido Socialista Húngaro", "MSZP", [
-            jingle("hungria", "2006", "ferenc-guyrcsany-campaign-song-2006", "Campaign song (Gyurcsány)"),
+            jingle("hungria", "2006", "ferenc-guyrcsany-campaign-song-2006", "Igen, igen"),
           ]),
           candidato("fidesz", "Aliança dos Jovens Democratas", "Fidesz", [
             jingle("hungria", "2006", "kitoro-oromre-lelj-vegre-magyarorszag-orban06", "Kitörő örömre lelj végre, Magyarország"),
@@ -403,7 +403,7 @@ export const acervo: Pais[] = [
         ],
       },
     ],
-    previstas: previstas("legislativa", [1998, 2002, 2010, 2014, 2018, 2022, 2026]),
+    previstas: previstas("parlamentar", [1998, 2002, 2010, 2014, 2018, 2022, 2026]),
   },
   {
     slug: "brasil",

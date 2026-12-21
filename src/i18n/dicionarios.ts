@@ -113,10 +113,11 @@ const pt = {
     "versao-completa": "versão completa",
     "versao-2": "segunda versão",
   } satisfies Record<NotaItem, string>,
-  tiposEleicao: {
+    tiposEleicao: {
     presidencial: "Presidencial",
     legislativa: "Legislativa",
     plebiscito: "Plebiscito",
+    parlamentar: "Parlamentar",
   } satisfies Record<TipoEleicao, string>,
   sobre: {
     titulo: "Sobre o uminternauta",
@@ -285,7 +286,7 @@ const en: Dicionario = {
     "versao-completa": "full version",
     "versao-2": "second version",
   },
-  tiposEleicao: { presidencial: "Presidential", legislativa: "General", plebiscito: "Plebiscite" },
+  tiposEleicao: { presidencial: "Presidential", legislativa: "General", plebiscito: "Plebiscite", parlamentar: "Parliamentary" },
   sobre: {
     titulo: "About uminternauta",
     apoio: "A digital archive for research into, and memory of, election campaigns.",
@@ -451,7 +452,7 @@ const es: Dicionario = {
     "versao-completa": "versión completa",
     "versao-2": "segunda versión",
   },
-  tiposEleicao: { presidencial: "Presidencial", legislativa: "General", plebiscito: "Plebiscito" },
+  tiposEleicao: { presidencial: "Presidencial", legislativa: "Legislativa", plebiscito: "Plebiscito", parlamentar: "Parlamentaria" },
   sobre: {
     titulo: "Acerca de uminternauta",
     apoio: "Un archivo digital para la investigación y la memoria de las campañas electorales.",
