@@ -20,8 +20,14 @@ export function generateStaticParams({ params }: { params: { pais: string } }) {
 
 function tituloEleicao(e: Eleicao, idioma: Idioma): string {
   const t = dicionario(idioma).eleicao;
-  const prefixo =
-    e.tipo === "presidencial" ? t.tituloPresidencial : e.tipo === "legislativa" ? t.tituloLegislativa : t.tituloPlebiscito;
+    const prefixo =
+    e.tipo === "presidencial"
+      ? t.tituloPresidencial
+      : e.tipo === "legislativa"
+        ? t.tituloLegislativa
+        : e.tipo === "parlamentar"
+          ? t.tituloParlamentar
+          : t.tituloPlebiscito;
   return `${prefixo} ${e.rotulo}`;
 }
 

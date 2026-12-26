@@ -1848,3 +1848,12 @@ main:has(> .canal:last-child) {
     font-size: 1rem;
   }
 }
+.player__volume {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.player__tempo {
+  min-width: 0;
+}
