@@ -170,11 +170,27 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+            {
+        slug: "2009-2010",
+        ano: 2009,
+        rotulo: "2009–2010",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("eduardo-frei", "Eduardo Frei Ruiz-Tagle", "Concertación", [
+            jingle("chile", "2009-2010", "todos-por-chile-todos-por-frei", "Todos por Chile, todos por Frei"),
+            jingle("chile", "2009-2010", "vamos-a-vivir-mejor-frei", "Vamos a vivir mejor"),
+          ]),
+          candidato("sebastian-pinera", "Sebastián Piñera", "Coalición por el Cambio", [
+            jingle("chile", "2009-2010", "unchileasi-pinera", "Un Chile así"),
+            jingle("chile", "2009-2010", "unchileasi-pinera-70seg", "Un Chile así (70s)"),
+            jingle("chile", "2009-2010", "sumate-al-cambio-pinera", "Súmate al cambio"),
+          ]),
+        ],
+      },
     ],
     previstas: [
       ...previstas("plebiscito", [[1988, "plebiscito-1988", "1988"]]),
       ...previstas("presidencial", [
-        [2009, "2009-2010", "2009–2010"],
         2013,
         2017,
         2021,
