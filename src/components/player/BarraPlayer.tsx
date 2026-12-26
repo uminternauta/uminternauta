@@ -5,6 +5,7 @@ import type { NotaItem } from "@/data/tipos";
 import { Animacao } from "@/components/Animacao";
 import { Icone } from "@/components/Icone";
 import { usePlayer } from "./ProvedorPlayer";
+import { ControleVolume } from "./ControleVolume";
 
 export interface RotulosPlayer {
   regiao: string;
@@ -116,6 +117,10 @@ export function BarraPlayer({ rotulos }: { rotulos: RotulosPlayer }) {
           }}
         />
         <span className="player__relogio">{tempo(duracao)}</span>
+      </div>
+
+      <div className="player__volume">
+        <ControleVolume />
       </div>
 
       <button type="button" className="botao-icone player__fechar" onClick={fechar} aria-label={rotulos.fechar}>
