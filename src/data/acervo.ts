@@ -443,6 +443,25 @@ export const acervo: Pais[] = [
     ],
     previstas: previstas("parlamentar", [1998, 2002, 2010, 2022, 2026]),
   },
+    {
+    slug: "paraguai",
+    iso: "PRY",
+    nome: { pt: "Paraguai", en: "Paraguay", es: "Paraguay" },
+    eleicoes: [
+      {
+        slug: "1993",
+        ano: 1993,
+        rotulo: "1993",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("juan-carlos-wasmosy", "Juan Carlos Wasmosy", "ANR-PC", [
+            jingle("paraguai", "1993", "presidente-wasmosy", "Presidente Wasmosy"),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("presidencial", [2008, 2013, 2018, 2023]),
+  },
   {
     slug: "brasil",
     iso: "BRA",
