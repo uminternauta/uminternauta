@@ -467,6 +467,10 @@ export const acervo: Pais[] = [
         candidatos: [
           candidato("fernando-lugo", "Fernando Lugo", "Alianza Patriótica para el Cambio", [
             jingle("paraguai", "2008", "lugo-tiene-corazon", "Lugo tiene corazón"),
+            jingle("paraguai", "2008", "lugo-presidente", "Lugo presidente, gana Paraguay"),
+          ]),
+          candidato("blanca-ovelar", "Blanca Ovelar", "ANR-PC", [
+            jingle("paraguai", "2008", "chereindykunakoygua-blanca-ovelar", "Che Reindy Kuña Koygua"),
           ]),
         ],
       },
@@ -488,6 +492,9 @@ export const acervo: Pais[] = [
         rotulo: "2018",
         tipo: "presidencial",
         candidatos: [
+          candidato("mario-abdo-benitez", "Mario Abdo Benítez", "ANR-PC", [
+            jingle("paraguai", "2018", "canta-con-marito", "Cantá con Marito"),
+          ]),
           candidato("efrain-alegre", "Efraín Alegre", "Alianza GANAR", [
             jingle("paraguai", "2018", "efrainalegre-unidos-estamos", "Unidos estamos"),
           ]),
