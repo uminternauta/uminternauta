@@ -444,7 +444,7 @@ export const acervo: Pais[] = [
     previstas: previstas("parlamentar", [1998, 2002, 2010, 2022, 2026]),
   },
     {
-    slug: "paraguai",
+        slug: "paraguai",
     iso: "PRY",
     nome: { pt: "Paraguai", en: "Paraguay", es: "Paraguay" },
     eleicoes: [
@@ -459,8 +459,53 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+    {
+        slug: "2008",
+        ano: 2008,
+        rotulo: "2008",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("fernando-lugo", "Fernando Lugo", "Alianza Patriótica para el Cambio", [
+            jingle("paraguai", "2008", "lugo-tiene-corazon", "Lugo tiene corazón"),
+          ]),
+        ],
+      },
+      {
+        slug: "2013",
+        ano: 2013,
+        rotulo: "2013",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("horacio-cartes", "Horacio Cartes", "ANR-PC", [
+            jingle("paraguai", "2013", "spotpublicitario-horacio-cartes", "Lista 1"),
+            jingle("paraguai", "2013", "jovenes-con-honor-cartes", "Jóvenes con Honor"),
+          ]),
+        ],
+      },
+      {
+        slug: "2018",
+        ano: 2018,
+        rotulo: "2018",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("efrain-alegre", "Efraín Alegre", "Alianza GANAR", [
+            jingle("paraguai", "2018", "efrainalegre-unidos-estamos", "Unidos estamos"),
+          ]),
+        ],
+      },
+      {
+        slug: "2023",
+        ano: 2023,
+        rotulo: "2023",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("santiago-pena", "Santiago Peña", "ANR-PC", [
+            jingle("paraguai", "2023", "juntos-podemos-estar-mejor-santipena", "Juntos podemos estar mejor"),
+          ]),
+        ],
+      },
     ],
-    previstas: previstas("presidencial", [2008, 2013, 2018, 2023]),
+    previstas: previstas("presidencial", [1989, 1998, 2003]),
   },
   {
     slug: "brasil",
