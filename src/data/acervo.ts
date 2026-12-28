@@ -700,18 +700,18 @@ export const acervo: Pais[] = [
     nome: { pt: "Bolívia", en: "Bolivia", es: "Bolivia" },
     eleicoes: [
       {
-        slug: "ano-da-eleicao",
-        ano: 0,
-        rotulo: "ano-da-eleicao",
+        slug: "1989",
+        ano: 1989,
+        rotulo: "1989",
         tipo: "presidencial",
         candidatos: [
-          candidato("slug-do-candidato", "Nome do Candidato", "Partido", [
-            jingle("bolivia", "ano-da-eleicao", "slug-do-arquivo", "Título do jingle"),
+          candidato("hugo-banzer", "Hugo Banzer", "ADN", [
+            jingle("bolivia", "1989", "todos-con-banzer", "Todos con Banzer"),
           ]),
         ],
       },
     ],
-    previstas: previstas("presidencial", [1985, 1989, 1993, 1997, 2002, 2005, 2009, 2014, 2019, 2020, 2025]),
+    previstas: previstas("presidencial", [1985, 1993, 1997, 2002, 2005, 2009, 2014, 2019, 2020, 2025]),
   },
     {
     slug: "uruguai",
@@ -719,18 +719,18 @@ export const acervo: Pais[] = [
     nome: { pt: "Uruguai", en: "Uruguay", es: "Uruguay" },
     eleicoes: [
       {
-        slug: "ano-da-eleicao",
-        ano: 0,
-        rotulo: "ano-da-eleicao",
+        slug: "1999",
+        ano: 1999,
+        rotulo: "1999",
         tipo: "presidencial",
         candidatos: [
-          candidato("slug-do-candidato", "Nome do Candidato", "Partido", [
-            jingle("uruguai", "ano-da-eleicao", "slug-do-arquivo", "Título do jingle"),
+          candidato("tabare-vazquez", "Tabaré Vázquez", "Frente Amplio", [
+            jingle("uruguai", "1999", "frente-amplio-04", "Frente Amplio"),
           ]),
         ],
       },
     ],
-    previstas: previstas("presidencial", [1984, 1989, 1994, 1999, 2004, 2009, 2014, 2019, 2024]),
+    previstas: previstas("presidencial", [1984, 1989, 1994, 2004, 2009, 2014, 2019, 2024]),
   },
   {
     slug: "brasil",
