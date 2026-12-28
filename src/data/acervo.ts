@@ -541,6 +541,95 @@ export const acervo: Pais[] = [
     ],
     previstas: previstas("parlamentar", [1979, 1982, 1986, 1989, 1993, 1996, 2000, 2004, 2008, 2011, 2015, 2016, 2019, 2023]),
   },
+        {
+    slug: "venezuela",
+    iso: "VEN",
+    nome: { pt: "Venezuela", en: "Venezuela", es: "Venezuela" },
+    eleicoes: [
+      {
+        slug: "1983",
+        ano: 1983,
+        rotulo: "1983",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("jaime-lusinchi", "Jaime Lusinchi", "Acción Democrática", [
+            jingle("venezuela", "1983", "adelante-a-luchar-lusinchi", "Adelante a luchar"),
+          ]),
+        ],
+      },
+      {
+        slug: "1988",
+        ano: 1988,
+        rotulo: "1988",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("carlos-andres-perez", "Carlos Andrés Pérez", "Acción Democrática", [
+            jingle("venezuela", "1988", "cap-elgocho", "Ahí viene el gocho"),
+          ]),
+        ],
+      },
+      {
+        slug: "1993",
+        ano: 1993,
+        rotulo: "1993",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("rafael-caldera", "Rafael Caldera", "Convergencia", [
+            jingle("venezuela", "1993", "echale-una-mano-a-vzl", "¡Échale una mano a Venezuela! / Convergencia + discurso de Caldera"),
+          ]),
+        ],
+      },
+      {
+        slug: "1998",
+        ano: 1998,
+        rotulo: "1998",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("hugo-chavez", "Hugo Chávez", "Polo Patriótico", [
+            jingle("venezuela", "1998", "llego-la-hora-dela-verdad", "Llegó la hora de la verdad"),
+          ]),
+        ],
+      },
+      {
+        slug: "2000",
+        ano: 2000,
+        rotulo: "2000",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("hugo-chavez", "Hugo Chávez", "Polo Patriótico", [
+            jingle("venezuela", "2000", "no-pasaran-no-volveran", "No pasarán, no volverán"),
+          ]),
+        ],
+      },
+      {
+        slug: "2012",
+        ano: 2012,
+        rotulo: "2012",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("hugo-chavez", "Hugo Chávez", "PSUV", [
+          jingle("venezuela", "2012", "vamos-pa-lante-chavez", "Vamos pa'lante"),
+        ]),
+          candidato("henrique-capriles", "Henrique Capriles", "MUD", [
+            jingle("venezuela", "2012", "hay-un-camino", "Hay un camino"),
+            jingle("venezuela", "2012", "hay-un-camino-v2", "Hay un camino (pop)"),
+          ]),
+        ],
+      },
+      {
+        slug: "2024",
+        ano: 2024,
+        rotulo: "2024",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("edmundo-gonzalez", "Edmundo González Urrutia", "Plataforma Unitaria Democrática", [
+            jingle("venezuela", "2024", "la-llave", "La llave"),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("presidencial", [2006, 2013, 2018]),
+  },
   {
     slug: "brasil",
     iso: "BRA",
