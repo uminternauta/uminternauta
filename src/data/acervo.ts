@@ -674,6 +674,25 @@ export const acervo: Pais[] = [
     ],
     previstas: previstas("presidencial", [1979, 1984, 1988, 1992, 2002, 2006, 2009, 2013, 2017, 2021, 2023, 2025]),
   },
+    {
+    slug: "colombia",
+    iso: "COL",
+    nome: { pt: "Colômbia", en: "Colombia", es: "Colombia" },
+    eleicoes: [
+      {
+        slug: "ano-da-eleicao",
+        ano: 0,
+        rotulo: "ano-da-eleicao",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("slug-do-candidato", "Nome do Candidato", "Partido", [
+            jingle("colombia", "ano-da-eleicao", "slug-do-arquivo", "Título do jingle"),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("presidencial", [1978, 1982, 1986, 1990, 1994, 1998, 2002, 2006, 2010, 2014, 2018, 2022, 2026]),
+  },
   {
     slug: "brasil",
     iso: "BRA",
