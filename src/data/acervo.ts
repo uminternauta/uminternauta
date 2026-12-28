@@ -514,6 +514,33 @@ export const acervo: Pais[] = [
     ],
     previstas: previstas("presidencial", [1989, 1998, 2003]),
   },
+    {
+    slug: "espanha",
+    iso: "ESP",
+    nome: { pt: "Espanha", en: "Spain", es: "España" },
+    eleicoes: [
+      {
+        slug: "1977",
+        ano: 1977,
+        rotulo: "1977",
+        tipo: "parlamentar",
+        candidatos: [
+          candidato("adolfo-suarez", "Adolfo Suárez", "UCD", [
+            jingle("espanha", "1977", "karaoke-ucd", "Instrumental UCD"),
+            jingle("espanha", "1977", "himno-ucd", "Himno UCD"),
+          ]),
+          candidato("felipe-gonzalez", "Felipe González", "PSOE", [
+            jingle("espanha", "1977", "mi-pueblo-es", "Mi pueblo es"),
+            jingle("espanha", "1977", "companero-unete", "Compañero, únete"),
+          ]),
+          candidato("manuel-fraga", "Manuel Fraga", "Alianza Popular", [
+            jingle("espanha", "1977", "manuelfraga-hayquebuscar", "Hay que buscar"),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("parlamentar", [1979, 1982, 1986, 1989, 1993, 1996, 2000, 2004, 2008, 2011, 2015, 2016, 2019, 2023]),
+  },
   {
     slug: "brasil",
     iso: "BRA",
