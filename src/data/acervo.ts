@@ -680,18 +680,57 @@ export const acervo: Pais[] = [
     nome: { pt: "Colômbia", en: "Colombia", es: "Colombia" },
     eleicoes: [
       {
+        slug: "1998",
+        ano: 1998,
+        rotulo: "1998",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("andres-pastrana", "Andrés Pastrana", "Partido Conservador Colombiano", [
+            jingle("colombia", "1998", "por-el-renacer", "Por el renacer"),
+            jingle("colombia", "1998", "elcambio-esahora", "El cambio es ahora"),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("presidencial", [1978, 1982, 1986, 1990, 1994, 2002, 2006, 2010, 2014, 2018, 2022, 2026]),
+  },
+    {
+    slug: "bolivia",
+    iso: "BOL",
+    nome: { pt: "Bolívia", en: "Bolivia", es: "Bolivia" },
+    eleicoes: [
+      {
         slug: "ano-da-eleicao",
         ano: 0,
         rotulo: "ano-da-eleicao",
         tipo: "presidencial",
         candidatos: [
           candidato("slug-do-candidato", "Nome do Candidato", "Partido", [
-            jingle("colombia", "ano-da-eleicao", "slug-do-arquivo", "Título do jingle"),
+            jingle("bolivia", "ano-da-eleicao", "slug-do-arquivo", "Título do jingle"),
           ]),
         ],
       },
     ],
-    previstas: previstas("presidencial", [1978, 1982, 1986, 1990, 1994, 1998, 2002, 2006, 2010, 2014, 2018, 2022, 2026]),
+    previstas: previstas("presidencial", [1985, 1989, 1993, 1997, 2002, 2005, 2009, 2014, 2019, 2020, 2025]),
+  },
+    {
+    slug: "uruguai",
+    iso: "URY",
+    nome: { pt: "Uruguai", en: "Uruguay", es: "Uruguay" },
+    eleicoes: [
+      {
+        slug: "ano-da-eleicao",
+        ano: 0,
+        rotulo: "ano-da-eleicao",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("slug-do-candidato", "Nome do Candidato", "Partido", [
+            jingle("uruguai", "ano-da-eleicao", "slug-do-arquivo", "Título do jingle"),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("presidencial", [1984, 1989, 1994, 1999, 2004, 2009, 2014, 2019, 2024]),
   },
   {
     slug: "brasil",
