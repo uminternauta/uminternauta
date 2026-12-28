@@ -641,6 +641,39 @@ export const acervo: Pais[] = [
     ],
     previstas: previstas("presidencial", [2006, 2013, 2018]),
   },
+    {
+    slug: "equador",
+    iso: "ECU",
+    nome: { pt: "Equador", en: "Ecuador", es: "Ecuador" },
+    eleicoes: [
+      {
+        slug: "1996",
+        ano: 1996,
+        rotulo: "1996",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("abdala-bucaram", "Abdalá Bucaram", "Partido Roldosista Ecuatoriano", [
+            jingle("equador", "1996", "la-fuerza-de-los-pobres", "La fuerza de los pobres"),
+          ]),
+          candidato("jaime-nebot", "Jaime Nebot", "Partido Social Cristiano", [
+            jingle("equador", "1996", "jaime-nebot", "Primero la gente"),
+          ]),
+        ],
+      },
+      {
+        slug: "1998",
+        ano: 1998,
+        rotulo: "1998",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("rodrigo-borja", "Rodrigo Borja", "Izquierda Democrática", [
+            jingle("equador", "1998", "borja-estoybuscando", "Estoy buscando"),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("presidencial", [1979, 1984, 1988, 1992, 2002, 2006, 2009, 2013, 2017, 2021, 2023, 2025]),
+  },
   {
     slug: "brasil",
     iso: "BRA",
