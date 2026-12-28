@@ -602,6 +602,17 @@ export const acervo: Pais[] = [
         ],
       },
       {
+        slug: "2006",
+        ano: 2006,
+        rotulo: "2006",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("hugo-chavez", "Hugo Chávez", "Polo Patriótico", [
+            jingle("venezuela", "2006", "la-verdad-gustavo-arreaza", "La verdad"),
+          ]),
+        ],
+      },
+      {
         slug: "2012",
         ano: 2012,
         rotulo: "2012",
