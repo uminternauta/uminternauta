@@ -671,8 +671,19 @@ export const acervo: Pais[] = [
           ]),
         ],
       },
+            {
+        slug: "2009",
+        ano: 2009,
+        rotulo: "2009",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("rafael-correa", "Rafael Correa", "Alianza PAIS", [
+            jingle("equador", "2009", "como-sera-la-patria", "Cómo Será la Patria"),
+          ]),
+        ],
+      },
     ],
-    previstas: previstas("presidencial", [1979, 1984, 1988, 1992, 2002, 2006, 2009, 2013, 2017, 2021, 2023, 2025]),
+    previstas: previstas("presidencial", [1979, 1984, 1988, 1992, 2002, 2006, 2013, 2017, 2021, 2023, 2025]),
   },
     {
     slug: "colombia",
