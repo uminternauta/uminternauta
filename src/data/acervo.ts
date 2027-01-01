@@ -743,11 +743,100 @@ export const acervo: Pais[] = [
     ],
     previstas: previstas("presidencial", [1984, 1989, 1994, 2004, 2009, 2014, 2019, 2024]),
   },
-    {
+  {
     slug: "mexico",
     iso: "MEX",
     nome: { pt: "México", en: "Mexico", es: "México" },
     eleicoes: [
+            {
+        slug: "2006",
+        ano: 2006,
+        rotulo: "2006",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("felipe-calderon", "Felipe Calderón", "PAN", [
+            jingle("mexico", "2006", "para-que-vivamos-mejor-original", "Para que vivamos mejor (original)"),
+            jingle("mexico", "2006", "para-que-vivamos-mejor-banda", "Para que vivamos mejor (banda)"),
+            jingle("mexico", "2006", "para-que-vivamos-mejor-banda1", "Para que vivamos mejor (banda)", { nota: "versao-2" }),
+            jingle("mexico", "2006", "para-que-vivamos-mejor-cumbia", "Para que vivamos mejor (cumbia)"),
+            jingle("mexico", "2006", "para-que-vivamos-mejor-cumbia1", "Para que vivamos mejor (cumbia)", { nota: "versao-2" }),
+            jingle("mexico", "2006", "para-que-vivamos-mejor-salsa", "Para que vivamos mejor (salsa)"),
+            jingle("mexico", "2006", "para-que-vivamos-mejor-salsa1", "Para que vivamos mejor (salsa)", { nota: "versao-2" }),
+            jingle("mexico", "2006", "para-que-vivamos-mejor-rock", "Para que vivamos mejor (rock)"),
+            jingle("mexico", "2006", "para-que-vivamos-mejor-instrumental", "Para que vivamos mejor (instrumental)"),
+            jingle("mexico", "2006", "por-mexico-fc-completo", "Por México", { nota: "versao-completa" }),
+            jingle("mexico", "2006", "por-mexico-fc-pop", "Por México (pop)"),
+            jingle("mexico", "2006", "por-mexico-fc-spot", "Por México (spot)"),
+          ]),
+          candidato("andres-manuel-lopez-obrador", "Andrés Manuel López Obrador", "Coalición por el Bien de Todos", [
+            jingle("mexico", "2006", "andres-manuel-presidente", "Andrés Manuel presidente"),
+            jingle("mexico", "2006", "andres-manuel-y-marcelo", "Andrés Manuel y Marcelo"),
+            jingle("mexico", "2006", "blues-amlo", "Blues AMLO"),
+            jingle("mexico", "2006", "chilena-amlo", "Chilena AMLO"),
+            jingle("mexico", "2006", "chilena-poniatowska-y-obrador", "Chilena (Poniatowska y Obrador)"),
+            jingle("mexico", "2006", "comite-ciudadano", "Comité ciudadano"),
+            jingle("mexico", "2006", "con-lopez-obrador", "Con López Obrador"),
+            jingle("mexico", "2006", "corrido-a-amlo", "Corrido a AMLO"),
+            jingle("mexico", "2006", "corrido-a-andres-manuel", "Corrido a Andrés Manuel"),
+            jingle("mexico", "2006", "este-es-el-cambio", "Este es el cambio"),
+            jingle("mexico", "2006", "la-ciudad-de-la-esperanza", "La ciudad de la esperanza"),
+            jingle("mexico", "2006", "todos-juntos", "Todos juntos"),
+            jingle("mexico", "2006", "un-gallo-de-corazon", "Un gallo de corazón"),
+            jingle("mexico", "2006", "en-pie-de-lucha", "En pie de lucha"),
+            jingle("mexico", "2006", "futuro-presidente", "Futuro presidente"),
+            jingle("mexico", "2006", "himno-a-la-vida", "Himno a la vida"),
+            jingle("mexico", "2006", "himno-a-lopez-obrador", "Himno a López Obrador"),
+            jingle("mexico", "2006", "la-alegria-esta-por-llegar", "La alegría está por llegar"),
+            jingle("mexico", "2006", "la-esperanza-mexicana", "La esperanza mexicana"),
+            jingle("mexico", "2006", "la-izquierda-mexicana", "La izquierda mexicana"),
+            jingle("mexico", "2006", "lider-patriota", "Líder patriota"),
+            jingle("mexico", "2006", "lopezobrador-a-la-presidencia-spot1", "López Obrador a la presidencia (spot 1)"),
+            jingle("mexico", "2006", "lopezobrador-a-la-presidencia-spot2", "López Obrador a la presidencia (spot 2)"),
+            jingle("mexico", "2006", "los-encinos", "Los Encinos"),
+            jingle("mexico", "2006", "no-al-desafuero", "No al desafuero"),
+            jingle("mexico", "2006", "obrador-y-el-prd", "Obrador y el PRD"),
+            jingle("mexico", "2006", "patria-nueva", "Patria nueva"),
+            jingle("mexico", "2006", "aganar-con-lopez-obrador", "A ganar con López Obrador"),
+            jingle("mexico", "2006", "al-triunfo-lo-vamos-a-llevar", "Al triunfo lo vamos a llevar"),
+            jingle("mexico", "2006", "amlo-amlo", "AMLO, AMLO"),
+            jingle("mexico", "2006", "andres-lopez-obrador", "Andrés López Obrador"),
+            jingle("mexico", "2006", "zapata-vive", "Zapata vive"),
+            jingle("mexico", "2006", "corrido-a-lopez-obrador", "Corrido a López Obrador"),
+            jingle("mexico", "2006", "cumbia-lopez-obrador", "Cumbia López Obrador"),
+            jingle("mexico", "2006", "cumplir-es-mi-fuerza", "Cumplir es mi fuerza"),
+            jingle("mexico", "2006", "cuna-humilde", "Cuna humilde"),
+            jingle("mexico", "2006", "de-fiesta-con-amlo", "De fiesta con AMLO"),
+            jingle("mexico", "2006", "andres-manuel-lopez-obrador-es-el-mejor", "Andrés Manuel López Obrador es el mejor"),
+            jingle("mexico", "2006", "el-candidato-elejido", "El candidato elegido"),
+            jingle("mexico", "2006", "el-complot", "El complot"),
+            jingle("mexico", "2006", "el-gallo-el-pueblo", "El gallo, el pueblo"),
+            jingle("mexico", "2006", "amlo-por-el-bien-de-todos", "AMLO por el bien de todos"),
+            jingle("mexico", "2006", "amlo-por-mexico", "AMLO por México"),
+            jingle("mexico", "2006", "porrata-basquena-amlo", "Porrata basquena"),
+            jingle("mexico", "2006", "proyecto-de-nacion-amlo", "Proyecto de nación"),
+            jingle("mexico", "2006", "que-viva-el-movimiento-ciudadano", "Que viva el movimiento ciudadano"),
+            jingle("mexico", "2006", "rayito-de-esperanza", "Rayito de esperanza"),
+            jingle("mexico", "2006", "rayo-de-esperanza", "Rayo de esperanza"),
+            jingle("mexico", "2006", "reggeton-pejelagarto", "Reggaetón pejelagarto"),
+            jingle("mexico", "2006", "rock-estoy-con-obrador", "Rock: estoy con Obrador"),
+            jingle("mexico", "2006", "tresgallos-en-el-palenque", "Tres gallos en el palenque"),
+            jingle("mexico", "2006", "un-grillo-obediente", "Un grillo obediente"),
+            jingle("mexico", "2006", "va-a-cumplir", "Va a cumplir"),
+            jingle("mexico", "2006", "vengan-amigos", "Vengan amigos"),
+            jingle("mexico", "2006", "color-esperanza-amlo", "Color esperanza"),
+            jingle("mexico", "2006", "vamos-con-el-peje", "Vamos con el Peje"),
+            jingle("mexico", "2006", "viva-nuestro-presidente-andreslopez-obrador", "Viva nuestro presidente Andrés López Obrador"),
+            jingle("mexico", "2006", "andres-lopez-obrador-el-proximo-presidente", "Andrés López Obrador, el próximo presidente"),
+            jingle("mexico", "2006", "el-baile-del-peje-amlo", "El baile del Peje"),
+            jingle("mexico", "2006", "yo-soy-una-cancion-que-escapo-de-la-luna-1", "Yo soy una canción que escapó de la Luna (1)"),
+            jingle("mexico", "2006", "yo-soy-una-cancion-que-escapo-de-la-luna-2", "Yo soy una canción que escapó de la Luna (2)"),
+            jingle("mexico", "2006", "yo-soy-una-cancion-que-escapo-de-la-luna-3", "Yo soy una canción que escapó de la Luna (3)"),
+          ]),
+          candidato("roberto-madrazo", "Roberto Madrazo", "Alianza por México", [
+            jingle("mexico", "2006", "con-madrazo-si", "Con Madrazo sí"),
+          ]),
+        ],
+      },
       {
         slug: "2012",
         ano: 2012,
@@ -791,6 +880,140 @@ export const acervo: Pais[] = [
       },
     ],
     previstas: previstas("presidencial", [1988, 1994, 2000, 2006, 2018, 2024]),
+  },
+    {
+    slug: "portugal",
+    iso: "PRT",
+    nome: { pt: "Portugal", en: "Portugal", es: "Portugal" },
+    eleicoes: [
+      {
+        slug: "1976",
+        ano: 1976,
+        rotulo: "1976",
+        tipo: "legislativa",
+        candidatos: [
+          candidato("francisco-sa-carneiro", "Francisco Sá Carneiro", "PPD/PSD", [
+            jingle("portugal", "1976", "hino-paz-pao-povo-liberdade", "Paz, pão, povo e liberdade"),
+          ]),
+          ],
+      },
+            {
+        slug: "1986",
+        ano: 1986,
+        rotulo: "1986",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("mario-soares", "Mário Soares", "PS", [
+            jingle("portugal", "1986", "rock-da-liberdade", "Rock da Liberdade"),
+          ]),
+          candidato("freitas-do-amaral", "Diogo Freitas do Amaral", "CDS", [
+            jingle("portugal", "1986", "para-frente-portugal", "Prá frente, Portugal!"),
+          ]),
+        ],
+      },
+      {
+        slug: "1987",
+        ano: 1987,
+        rotulo: "1987",
+        tipo: "legislativa",
+        candidatos: [
+          candidato("anibal-cavaco-silva", "Aníbal Cavaco Silva", "PPD/PSD", [
+            jingle("portugal", "1987", "nos-somos-um-rio", "Nós somos um rio"),
+            jingle("portugal", "1987", "paz-pao-povo-liberdade", "Paz, pão, povo e liberdade"),
+          ]),
+        ],
+      },
+      {
+        slug: "1991",
+        ano: 1991,
+        rotulo: "1991",
+        tipo: "legislativa",
+        candidatos: [
+          candidato("anibal-cavaco-silva", "Aníbal Cavaco Silva", "PPD/PSD", [
+            jingle("portugal", "1991", "portugal-esta-terra", "Portugal, esta terra"),
+            ]),
+        ],
+      },
+      {
+        slug: "2005",
+        ano: 2005,
+        rotulo: "2005",
+        tipo: "legislativa",
+        candidatos: [
+          candidato("jose-socrates", "José Sócrates", "Partido Socialista", [
+            jingle("portugal", "2005", "obrigado-jose-socrates", "Obrigado José Sócrates"),
+            jingle("portugal", "2005", "karaokeobrigado-jose-socrates", "Obrigado José Sócrates (karaokê)"),
+          ]),
+          candidato("pedro-santana-lopes", "Pedro Santana Lopes", "PPD/PSD", [
+            jingle("portugal", "2005", "menino-guerreiro", "Menino Guerreiro"),
+            ]),
+        ],
+      },
+            {
+        slug: "2006",
+        ano: 2006,
+        rotulo: "2006",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("anibal-cavaco-silva", "Aníbal Cavaco Silva", "PPD/PSD", [
+            jingle("portugal", "2006", "portugal-maior", "Portugal Maior"),
+          ]),
+        ],
+      },
+      {
+        slug: "2015",
+        ano: 2015,
+        rotulo: "2015",
+        tipo: "legislativa",
+        candidatos: [
+          candidato("pedro-passos-coelho", "Pedro Passos Coelho", "PPD/PSD - Portugal à Frente", [
+            jingle("portugal", "2015", "portugal-pode-mais", "Agora Portugal pode mais"),
+            jingle("portugal", "2015", "portugal-a-frente", "Portugal à Frente"),
+            jingle("portugal", "2015", "portugal-a-frente-convencao", "Portugal à Frente (convenção)"),
+            jingle("portugal", "2015", "portugal-a-frente-v2", "Portugal à Frente (versão II)"),
+          ]),
+        ],
+      },
+      {
+        slug: "2025",
+        ano: 2025,
+        rotulo: "2025",
+        tipo: "legislativa",
+        candidatos: [
+          candidato("luis-montenegro", "Luís Montenegro", "AD - Coligação PSD/CDS", [
+            jingle("portugal", "2025", "hino-ad", "Deixe o Luís trabalhar"),
+          ]),
+          candidato("andre-ventura", "André Ventura", "Chega!", [
+            jingle("portugal", "2025", "chega-av", "Chega de esperar"),
+            ]),
+        ],
+      },
+            {
+        slug: "2026",
+        ano: 2026,
+        rotulo: "2026",
+        tipo: "presidencial",
+        candidatos: [
+          candidato("henrique-gouveia-e-melo", "Henrique Gouveia e Melo", "Independente", [
+            jingle("portugal", "2026", "gm-unir-portugal", "Unir Portugal"),
+          ]),
+          candidato("antonio-jose-seguro", "António José Seguro", "PS", [
+            jingle("portugal", "2026", "seguro-e-fixe", "Seguro é fixe"),
+          ]),
+          candidato("andre-ventura", "André Ventura", "Chega", [
+            jingle("portugal", "2026", "isto-nao-e-bangladesh", "Isto não é Bangladesh"),
+            jingle("portugal", "2026", "mix-de-jingles", "Mix de jingles"),
+          ]),
+          candidato("luis-marques-mendes", "Luís Marques Mendes", "PPD/PSD", [
+            jingle("portugal", "2026", "luis-marques-mendes-presidente", "Hino de Luís Marques Mendes"),
+          ]),
+          candidato("joao-cotrim-figueiredo", "João Cotrim Figueiredo", "Iniciativa Liberal", [
+            jingle("portugal", "2026", "hino-de-campanha-jcf", "Hino de campanha"),
+          ]),
+        ],
+      },
+    ],
+    previstas: previstas("legislativa", [1979, 1980, 1983, 1985, 1995, 1999, 2002, 2009, 2011, 2019, 2022, 2024]),
   },
   {
     slug: "brasil",
